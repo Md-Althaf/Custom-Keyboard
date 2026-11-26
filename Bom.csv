@@ -1,14 +1,11 @@
-# Custom Keyboard BOM
-
-| Item | Description | Qty | Unit Price (₹) | Total (₹) | Link |
-| :--- | :--- | ---: | ---: | ---: | :--- |
-| Blank DSA 1U Keycaps (Pack of 10) | 1U Keycaps | 6 Packs | 100 | 600 | [Product](https://meckeys.com) |
-| Blank DSA 6.25U Spacebar | Spacebar Keycap | 1 | 150 | 150 | [Product](https://meckeys.com) |
-| Blank DSA Modifier Keycaps (2U) | Modifier Keycaps | 2 | 100 | 200 | [Product](https://meckeys.com) |
-| Blank DSA Modifier Keycaps (1.5U) | Modifier Keycaps | 2 | 60 | 120 | [Product](https://meckeys.com) |
-| Blank DSA Modifier Keycaps (1.25U) | Modifier Keycaps | 2 | 40 | 80 | [Product](https://meckeys.com) |
-| Gateron G Pro 3.0 Switches | Pack of 10 | 8 Packs | 275 | 2,200 | [Product](https://meckeys.com) |
-| Kailh Hot-Swap Sockets | Pack of 10 | 8 Packs (80 Sockets) | 80 | 640 | [Product](https://meckeys.com) |
-| ESP32-C3 Mini Development Board | Unsoldered | 1 | 250 | 250 | [Product](https://robocraze.com) |
-| PCB Manufacturing | LionCircuits (2-Layer, 50 × 40 mm, Qty 5) | 1 | 5,070 | 5,070 | [Quote](https://lioncircuits.com) |
-| 3D Printed Case | Custom Case | 1 | 500 | 500 | — |
+Item,Description,Qty,Unit Price (INR),Total (INR),Link
+Blank DSA 1U Keycaps (Pack of 10),1U Keycaps,6 Packs,100,600,https://meckeys.com
+Blank DSA 6.25U Spacebar,Spacebar Keycap,1,150,150,https://meckeys.com
+Blank DSA Modifier Keycaps (2U),Modifier Keycaps,2,100,200,https://meckeys.com
+Blank DSA Modifier Keycaps (1.5U),Modifier Keycaps,2,60,120,https://meckeys.com
+Blank DSA Modifier Keycaps (1.25U),Modifier Keycaps,2,40,80,https://meckeys.com
+Gateron G Pro 3.0 Switches,Pack of 10,8 Packs,275,2200,https://meckeys.com
+Kailh Hot-Swap Sockets,Pack of 10,8 Packs (80 Sockets),80,640,https://meckeys.com
+ESP32-C3 Mini Development Board,Unsoldered,1,250,250,https://robocraze.com
+PCB Manufacturing,"LionCircuits (2-Layer, 50 x 40 mm, Qty 5)",1,5070,5070,https://lioncircuits.com
+3D Printed Case,Custom Case,1,500,500,
