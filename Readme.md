@@ -1,0 +1,37 @@
+# Custom Keyboard
+
+A custom gasket-style mechanical keyboard, but not completely gasket-mounted.
+
+This is a gasket-style keyboard with some amazing features. It has its own computer running inside it and a small display just enough to show titles, time, date and small images.
+
+It has a Raspberry Pi Zero 2 W to run Linux, and it's a modular keyboard with two parts.
+
+The first part is the main keyboard, which has all the keys and the ESP32 as its main controller.
+
+The second part is a detachable modular section. It has 5 keys, 3 rotary encoders and a small display. The main brain of this module is the Raspberry Pi Zero 2 W, which will run Linux and allow me to do small tasks. Writing and coding will probably be the biggest tasks I'll use it for.
+
+The modular section is detachable, so I can connect and disconnect it whenever I want. Both parts will communicate through pogo pins, which will also be used for charging the module.
+
+The whole idea is to make a keyboard that is not just a keyboard, but also has its own small computer and can do some extra stuff on its own.
+
+
+## screenshots 
+
+
+
+## bom 
+Item,Description,Qty,Unit Price (INR),Total (INR),Link
+Blank DSA 1U Keycaps (Pack of 10),1U Keycaps,6 Packs,100,600,https://meckeys.com/shop/accessories/keyboard-accessories/keycaps/blank/blank-dsa-keycaps-1u/
+Blank DSA 6.25U Spacebar,Spacebar Keycap,1,150,150,https://meckeys.com/shop/accessories/keyboard-accessories/keycaps/blank/blank-dsa-modifiers/
+Blank DSA Modifier Keycaps (2U),Modifier Keycaps,2,100,200,https://meckeys.com/shop/accessories/keyboard-accessories/keycaps/blank/blank-dsa-modifiers/
+Blank DSA Modifier Keycaps (1.5U),Modifier Keycaps,2,60,120,https://meckeys.com/shop/accessories/keyboard-accessories/keycaps/blank/blank-dsa-modifiers/
+Blank DSA Modifier Keycaps (1.25U),Modifier Keycaps,2,40,80,https://meckeys.com/shop/accessories/keyboard-accessories/keycaps/blank/blank-dsa-modifiers/
+Gateron G Pro 3.0 Switches,Pack of 10,8 Packs,275,2200,https://meckeys.com/shop/accessories/keyboard-accessories/key-switches/gateron-g-pro-3-0-switch/
+Kailh Hot-Swap Sockets,Pack of 10,8 Packs (80 Sockets),80,640,https://meckeys.com/shop/accessories/keyboard-accessories/key-switches/kailh-hot-swap-socket/
+ESP32-C3 Mini Development Board,Unsoldered,1,250,250,https://robocraze.com/products/esp32-c3-mini-development-board-unsoldered
+PCB Manufacturing,Robo - PCB manufacturing,1,4500 + 1700,6200,https://www.lioncircuits.com/quote?layers=2&units=5&dimensionX=50&dimensionY=40
+3D Printed Case,Custom Case,1,500,500,
+4-Pin Pogo Magnetic Connector,Magnetic connector pair,2 Pieces,210,420,https://www.flyrobo.in/4pin-pogo-magnetic-connector-pair
+LiPo Battery (10000mAh),Main keyboard battery,1,400,400,https://makerbazar.in/products/single-cell-3-7v-10000mah-lipo-battery
+LiPo Battery (1000mAh),Modular section battery,1,200,200,https://makerbazar.in/products/kp-523450-lipo-battery-single-cell-3-7-v-1000mah-lithium-polymer-battery
+Raspberry Pi Zero 2 W,Modular section computer,1,2100,2100,https://robu.in/product/raspberry-pi-zero-2-w/
