@@ -41,5 +41,11 @@ The whole idea is to make a keyboard that is not just a keyboard, but also has i
 
 
 
-## bom 
-pberry-pi-zero-2-w/
+## Why I made this?
+This is my first time making a keyboard, so I wanted to build a custom keyboard that actually fits my demands.
+
+I wanted to add a Linux system to it so I can code anywhere I want. I don't need to carry my whole system with me everywhere. I can just use the Raspberry Pi Zero 2 W, write code and commit directly from it.
+
+I also added a modular detachable section to the keyboard, which makes it more handy to use. I can detach and reconnect it whenever I want.
+
+The main idea was to make a keyboard that is not just for typing but also lets me do some small tasks and coding without needing my main PC all the time.
