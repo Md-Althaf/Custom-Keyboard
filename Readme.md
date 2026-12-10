@@ -17,7 +17,12 @@ The whole idea is to make a keyboard that is not just a keyboard, but also has i
 
 ## screenshots 
 
-# Bill of Materials (BOM)
+![Keyboard](images/image16.jpg)
+![Keyboard](images/images17.jpg)
+![Modulor](images/image19.jpg)
+![Modulor](images/image20.jpg)
+
+## Bill of Materials (BOM)
 
 | Item | Description | Qty | Unit Price (₹) | Total (₹) | Link |
 |---|---|---:|---:|---:|---|
