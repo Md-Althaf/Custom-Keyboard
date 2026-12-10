@@ -17,10 +17,10 @@ The whole idea is to make a keyboard that is not just a keyboard, but also has i
 
 ## screenshots 
 
-![Keyboard](images/images16.png)
-![Keyboard](images/images17.png)
-![Modulor](images/images19.png)
-![Modulor](images/images20.png)
+![Keyboard](images/image16.png)
+![Keyboard](images/image17.png)
+![Modulor](images/image19.png)
+![Modulor](images/image20.png)
 
 ## Bill of Materials (BOM)
 
