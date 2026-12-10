@@ -17,21 +17,29 @@ The whole idea is to make a keyboard that is not just a keyboard, but also has i
 
 ## screenshots 
 
+# Bill of Materials (BOM)
+
+| Item | Description | Qty | Unit Price (₹) | Total (₹) | Link |
+|---|---|---:|---:|---:|---|
+| Blank DSA 1U Keycaps (Pack of 10) | 1U Keycaps | 6 Packs | 100 | 600 | [Product](https://meckeys.com/shop/accessories/keyboard-accessories/keycaps/blank/blank-dsa-keycaps-1u/) |
+| Blank DSA 6.25U Spacebar | Spacebar Keycap | 1 | 150 | 150 | [Product](https://meckeys.com/shop/accessories/keyboard-accessories/keycaps/blank/blank-dsa-modifiers/) |
+| Blank DSA Modifier Keycaps (2U) | Modifier Keycaps | 2 | 100 | 200 | [Product](https://meckeys.com/shop/accessories/keyboard-accessories/keycaps/blank/blank-dsa-modifiers/) |
+| Blank DSA Modifier Keycaps (1.5U) | Modifier Keycaps | 2 | 60 | 120 | [Product](https://meckeys.com/shop/accessories/keyboard-accessories/keycaps/blank/blank-dsa-modifiers/) |
+| Blank DSA Modifier Keycaps (1.25U) | Modifier Keycaps | 2 | 40 | 80 | [Product](https://meckeys.com/shop/accessories/keyboard-accessories/keycaps/blank/blank-dsa-modifiers/) |
+| Gateron G Pro 3.0 Switches | Pack of 10 | 8 Packs | 275 | 2,200 | [Product](https://meckeys.com/shop/accessories/keyboard-accessories/key-switches/gateron-g-pro-3-0-switch/) |
+| Kailh Hot-Swap Sockets | Pack of 10 | 8 Packs (80 Sockets) | 80 | 640 | [Product](https://meckeys.com/shop/accessories/keyboard-accessories/key-switches/kailh-hot-swap-socket/) |
+| ESP32-C3 Mini Development Board | Unsoldered | 1 | 250 | 250 | [Product](https://robocraze.com/products/esp32-c3-mini-development-board-unsoldered) |
+| PCB Manufacturing | Robo – PCB manufacturing | 1 | 4,500 + 1,700 | 6,200 | [Quote](https://www.lioncircuits.com/quote?layers=2&units=5&dimensionX=50&dimensionY=40) |
+| 3D Printed Case | Custom Case | 1 | 2,000 | 2,000 | — |
+| 4-Pin Pogo Magnetic Connector | Magnetic connector pair | 2 Pieces | 210 | 420 | [Product](https://www.flyrobo.in/4pin-pogo-magnetic-connector-pair) |
+| LiPo Battery (10000mAh) | Main keyboard battery | 1 | 400 | 400 | [Product](https://makerbazar.in/products/single-cell-3-7v-10000mah-lipo-battery) |
+| LiPo Battery (1000mAh) | Modular section battery | 1 | 200 | 200 | [Product](https://makerbazar.in/products/kp-523450-lipo-battery-single-cell-3-7-v-1000mah-lithium-polymer-battery) |
+| Raspberry Pi Zero 2 W | Modular section computer | 1 | 2,100 | 2,100 | [Product](https://robu.in/product/raspberry-pi-zero-2-w/) |
+| | | | **Grand Total** | **₹15,560** | |
+
+**Note:** PCB manufacturing cost includes ₹4,500 + ₹1,700.
+
 
 
 ## bom 
-Item,Description,Qty,Unit Price (INR),Total (INR),Link
-Blank DSA 1U Keycaps (Pack of 10),1U Keycaps,6 Packs,100,600,https://meckeys.com/shop/accessories/keyboard-accessories/keycaps/blank/blank-dsa-keycaps-1u/
-Blank DSA 6.25U Spacebar,Spacebar Keycap,1,150,150,https://meckeys.com/shop/accessories/keyboard-accessories/keycaps/blank/blank-dsa-modifiers/
-Blank DSA Modifier Keycaps (2U),Modifier Keycaps,2,100,200,https://meckeys.com/shop/accessories/keyboard-accessories/keycaps/blank/blank-dsa-modifiers/
-Blank DSA Modifier Keycaps (1.5U),Modifier Keycaps,2,60,120,https://meckeys.com/shop/accessories/keyboard-accessories/keycaps/blank/blank-dsa-modifiers/
-Blank DSA Modifier Keycaps (1.25U),Modifier Keycaps,2,40,80,https://meckeys.com/shop/accessories/keyboard-accessories/keycaps/blank/blank-dsa-modifiers/
-Gateron G Pro 3.0 Switches,Pack of 10,8 Packs,275,2200,https://meckeys.com/shop/accessories/keyboard-accessories/key-switches/gateron-g-pro-3-0-switch/
-Kailh Hot-Swap Sockets,Pack of 10,8 Packs (80 Sockets),80,640,https://meckeys.com/shop/accessories/keyboard-accessories/key-switches/kailh-hot-swap-socket/
-ESP32-C3 Mini Development Board,Unsoldered,1,250,250,https://robocraze.com/products/esp32-c3-mini-development-board-unsoldered
-PCB Manufacturing,Robo - PCB manufacturing,1,4500 + 1700,6200,https://www.lioncircuits.com/quote?layers=2&units=5&dimensionX=50&dimensionY=40
-3D Printed Case,Custom Case,1,500,500,
-4-Pin Pogo Magnetic Connector,Magnetic connector pair,2 Pieces,210,420,https://www.flyrobo.in/4pin-pogo-magnetic-connector-pair
-LiPo Battery (10000mAh),Main keyboard battery,1,400,400,https://makerbazar.in/products/single-cell-3-7v-10000mah-lipo-battery
-LiPo Battery (1000mAh),Modular section battery,1,200,200,https://makerbazar.in/products/kp-523450-lipo-battery-single-cell-3-7-v-1000mah-lithium-polymer-battery
-Raspberry Pi Zero 2 W,Modular section computer,1,2100,2100,https://robu.in/product/raspberry-pi-zero-2-w/
+pberry-pi-zero-2-w/
