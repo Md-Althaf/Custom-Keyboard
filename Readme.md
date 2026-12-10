@@ -22,6 +22,8 @@ The whole idea is to make a keyboard that is not just a keyboard, but also has i
 ![Modulor](images/image19.png)
 ![Modulor](images/image20.png)
 
+Didn't want to make it congested, so all the Schematics and PCB images are in /images folder.
+
 ## Bill of Materials (BOM)
 
 | Item | Description | Qty | Unit Price (₹) | Total (₹) | Link |
